@@ -1,0 +1,64 @@
+/* Publicaciones */
+.publicacion-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 20px auto;
+  width: 50%;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-height: 150px;
+  position: relative;
+}
+
+.publicacion-autor {
+  font-weight: bold;
+  font-size: 18px;
+  color: #1c1e21;
+}
+
+.publicacion-fecha {
+  color: #888;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.publicacion-contenido {
+  margin: 10px 0;
+  font-size: 15px;
+  color: #333;
+  overflow-y: auto;
+}
+
+.texto-limitado {
+  max-height: 90px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ver-mas-btn {
+  background: none;
+  border: none;
+  color: #888;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.publicacion-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.publicacion-media img,
+.publicacion-media video {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+}
